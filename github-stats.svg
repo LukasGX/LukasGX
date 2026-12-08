@@ -57,31 +57,31 @@
 <text x="40" y="175" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" class="primary">LANGUAGES</text>
 <text x="40" y="240" font-family="Arial, Helvetica, sans-serif" font-size="14" class="primary">C#</text>
 <rect x="160" y="227" width="500" height="16" rx="8" class="bar-background"/>
-<rect x="160" y="227" width="110.72" height="16" rx="8" class="bar"/>
-<text x="860" y="240" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="14" class="secondary">22.14%</text>
+<rect x="160" y="227" width="110.52" height="16" rx="8" class="bar"/>
+<text x="860" y="240" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="14" class="secondary">22.10%</text>
 <text x="40" y="274" font-family="Arial, Helvetica, sans-serif" font-size="14" class="primary">JavaScript</text>
 <rect x="160" y="261" width="500" height="16" rx="8" class="bar-background"/>
-<rect x="160" y="261" width="108.13" height="16" rx="8" class="bar"/>
-<text x="860" y="274" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="14" class="secondary">21.63%</text>
+<rect x="160" y="261" width="108.18" height="16" rx="8" class="bar"/>
+<text x="860" y="274" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="14" class="secondary">21.64%</text>
 <text x="40" y="308" font-family="Arial, Helvetica, sans-serif" font-size="14" class="primary">HTML</text>
 <rect x="160" y="295" width="500" height="16" rx="8" class="bar-background"/>
-<rect x="160" y="295" width="84.40" height="16" rx="8" class="bar"/>
-<text x="860" y="308" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="14" class="secondary">16.88%</text>
+<rect x="160" y="295" width="84.44" height="16" rx="8" class="bar"/>
+<text x="860" y="308" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="14" class="secondary">16.89%</text>
 <text x="40" y="342" font-family="Arial, Helvetica, sans-serif" font-size="14" class="primary">Python</text>
 <rect x="160" y="329" width="500" height="16" rx="8" class="bar-background"/>
-<rect x="160" y="329" width="47.68" height="16" rx="8" class="bar"/>
+<rect x="160" y="329" width="47.71" height="16" rx="8" class="bar"/>
 <text x="860" y="342" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="14" class="secondary">9.54%</text>
 <text x="40" y="376" font-family="Arial, Helvetica, sans-serif" font-size="14" class="primary">CSS</text>
 <rect x="160" y="363" width="500" height="16" rx="8" class="bar-background"/>
-<rect x="160" y="363" width="43.84" height="16" rx="8" class="bar"/>
+<rect x="160" y="363" width="43.86" height="16" rx="8" class="bar"/>
 <text x="860" y="376" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="14" class="secondary">8.77%</text>
 <text x="40" y="410" font-family="Arial, Helvetica, sans-serif" font-size="14" class="primary">PHP</text>
 <rect x="160" y="397" width="500" height="16" rx="8" class="bar-background"/>
-<rect x="160" y="397" width="37.50" height="16" rx="8" class="bar"/>
+<rect x="160" y="397" width="37.52" height="16" rx="8" class="bar"/>
 <text x="860" y="410" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="14" class="secondary">7.50%</text>
 <text x="40" y="444" font-family="Arial, Helvetica, sans-serif" font-size="14" class="primary">TypeScript</text>
 <rect x="160" y="431" width="500" height="16" rx="8" class="bar-background"/>
-<rect x="160" y="431" width="33.43" height="16" rx="8" class="bar"/>
+<rect x="160" y="431" width="33.45" height="16" rx="8" class="bar"/>
 <text x="860" y="444" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="14" class="secondary">6.69%</text>
 <text x="40" y="478" font-family="Arial, Helvetica, sans-serif" font-size="14" class="primary">SCSS</text>
 <rect x="160" y="465" width="500" height="16" rx="8" class="bar-background"/>
